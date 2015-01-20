@@ -1,7 +1,7 @@
 ### loggerExt.tcl and pkgIndex.tcl in current working directory
-1) make sure two files [loggerExt.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/loggerExt.tcl) and [pkgIndex.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/pkgIndex.tcl) in your current working Tcl script.  If those files don't exist, then download those files and then copy to your working directory.
+1. make sure two files [loggerExt.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/loggerExt.tcl) and [pkgIndex.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/pkgIndex.tcl) in your current working Tcl script.  If those files don't exist, then download those files and then copy to your working directory.
 
-2) place snippet code before using configureLogger api in your Tcl script
+2. place snippet code before using configureLogger api in your Tcl script
 
 <pre>
 package require Tcl
@@ -22,9 +22,9 @@ namespace import ::loggerExt::*
 
 supposing `other directory` is **/Users/guest/tcl/lib/**
 
-1) make sure two files [loggerExt.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/loggerExt.tcl) and [pkgIndex.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/pkgIndex.tcl) in this directory **/Users/guest/tcl/lib/**.  If those files don't exist, then download those files and then copy to **/Users/guest/tcl/lib/**.
+1. make sure two files [loggerExt.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/loggerExt.tcl) and [pkgIndex.tcl](https://github.com/tmduong2000/tcl_loggerExt/blob/master/pkgIndex.tcl) in this directory **/Users/guest/tcl/lib/**.  If those files don't exist, then download those files and then copy to **/Users/guest/tcl/lib/**.
 
-2) open file pkgIndex.tcl and change to the following snippet
+2. open file pkgIndex.tcl and change to the following snippet
 
 <pre>
 lappend ::auto_path /Users/guest/tcl/lib/

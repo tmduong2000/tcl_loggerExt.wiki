@@ -33,7 +33,7 @@ one example of configuring your log message with ::loggerExt::configureLogger.  
 ```tcl
 # configure all log levels with
 #   - france-date-style at the following format
-#        abbr. moth and time zone (e.g Dec 11-12-2014 PST),
+#        abbr. weekday and time zone (e.g Dec 11-12-2014 PST),
 #   - user name
 #   - caller where log is invoked
 #   - log service name
@@ -58,16 +58,17 @@ the output of calling ${log}::info "Good morning America" will look like this
 ```
 
 #### Verifying message before using it:
-* this date **[Thu 26-02-2015 21:59:24 PST]** displays as the above requirement which is France-date style with abbr. of month and time zone.
+* this date **[Thu 26-02-2015 21:59:24 PST]** displays as the above requirement which is France-date style with abbr. of weekday and time zone.
 * we see **[global]** because we call this log at global scope.
 * **[logConsole]** is log service name.
 * **[info     ]** is log priority or log level.  In this case, info priority is being used.
 * **"Good morning America"** is a user provided message.
-<br><br>
+
+<br>
 
 Hope this tutorial will helps.
 
-Thanks for viewing.
+Thanks you for viewing.
 
 
 ***

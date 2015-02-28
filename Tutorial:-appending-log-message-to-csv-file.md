@@ -42,12 +42,12 @@ configureLogger ${log2CSV} \
     -filetype {csv}\
     -format {[%date%] _csv_ [%priority%] _csv_ '%message%'}
 
-${log2CSV}::info 'Hi Tom,'
-${log2CSV}::info 'Hi Tony, good to see you.'
-${log2CSV}::info 'me too.'
+${log2CSV}::info "Hi Tom,"
+${log2CSV}::info "Hi Tony, good to see you."
+${log2CSV}::info "me too."
 ```
 
-#### Step 4: check your csv file "demo_append_log_message_to_csv.csv"
+#### Step 4: examining your csv file "demo_append_log_message_to_csv.csv"
 ```tcl
 "[02/26/2015 21:47:09 PST]","[info     ]","'Hi Tom,'"
 "[02/26/2015 21:47:09 PST]","[info     ]","'Hi Tony, good to see you.'"

@@ -86,9 +86,9 @@ configureLogger ${logBodyCSV} \
 
 ${log2CSV}::info 'Hi Tom,'
 after 4000
-${log2CSV}::info 'Hi Tony, good to see you.'
+${log2CSV}::info "Hi Tony, good to see you."
 after 5000
-${log2CSV}::info 'me too.'
+${log2CSV}::info "me too."
 ```
 
 #### Step 8: examining your csv file "demo_header_prepend_log_message_to_csv.csv"

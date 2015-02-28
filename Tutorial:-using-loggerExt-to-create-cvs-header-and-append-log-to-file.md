@@ -40,7 +40,7 @@ setConfigOption writeaccessmode "append"
 setConfigOption prependposition "0"
 ```
 
-#### Step 3: configuring log message
+#### Step 3: configuring log message for csv header
 ```tcl
 configureLogger ${logHeaderCSV} \
     -levels all\
@@ -81,9 +81,9 @@ configureLogger ${logBodyCSV} \
     -filetype {csv}\
     -format {[%date%] _csv_ [%priority%] _csv_ '%message%'}
 
-${log2CSV}::info 'Hi Tom,'
-${log2CSV}::info 'Hi Tony, good to see you.'
-${log2CSV}::info 'me too.'
+${log2CSV}::info "Hi Tom,"
+${log2CSV}::info "Hi Tony, good to see you."
+${log2CSV}::info "me too."
 ```
 
 #### Step 8: examining your csv file "demo_header_append_log_message_to_csv.csv"
@@ -95,7 +95,7 @@ ${log2CSV}::info 'me too.'
 ```
 
 
-**Note**: the latest log message is being inserted at first line of file.
+**Note**: the latest log message is being inserted at the end of file.
 
 
 <br>

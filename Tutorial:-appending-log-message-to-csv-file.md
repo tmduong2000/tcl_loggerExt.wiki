@@ -5,16 +5,16 @@
 ***
 
 ### Procedure
-* **step 1**: create log service
-* **step 2**: configure configOptions by using api setConfigOption
-* **step 3**: configure logger which meet your log message format requirements
+* **step 1**: creating log service
+* **step 2**: configuring configOptions by using api setConfigOption
+* **step 3**: configuring logger which meet your log message format requirements
 * **step 4**: try to verify its message in cvs before using in your development
 
 <br>
 In this example, I will use "demo_append_log_message_to_csv.csv" as sample file.  The log message format will be **[date] [log priority] 'message'** where date must configure with this format **mm/dd/yyyy HH:MM:SS timezone**.
 <br>
 
-#### Step 1: create log service
+#### Step 1: creating log service
 ```tcl
 package require Tcl
 package require logger
@@ -25,7 +25,7 @@ namespace import ::loggerExt::*
 set log2CSV [::logger::init logToCSV]
 ```
 
-#### Step 2: configure configOptions
+#### Step 2: configuring configOptions
 ```tcl
 setConfigOption filename "demo_append_log_message_to_csv.csv"
 

@@ -89,9 +89,9 @@ ${log2CSV}::info "me too."
 #### Step 8: examining your csv file "demo_header_append_log_message_to_csv.csv"
 ```tcl
 "date","log level","data"
-"[02/26/2015 21:59:23 PST]","[info     ]","'Hi Tom,'"
-"[02/26/2015 21:59:25 PST]","[info     ]","'Hi Tony, good to see you.'"
-"[02/26/2015 21:59:28 PST]","[info     ]","'me too.'"
+"[02/26/2015 22:33:41 PST]","[info     ]","'Hi Tom,'"
+"[02/26/2015 22:33:41 PST]","[info     ]","'Hi Tony, good to see you.'"
+"[02/26/2015 22:33:41 PST]","[info     ]","'me too.'"
 ```
 
 

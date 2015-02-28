@@ -85,18 +85,18 @@ configureLogger ${logBodyCSV} \
     -format {[%date%] _csv_ [%priority%] _csv_ '%message%'}
 
 ${log2CSV}::info 'Hi Tom,'
-after 4000
+after 2000
 ${log2CSV}::info "Hi Tony, good to see you."
-after 5000
+after 1000
 ${log2CSV}::info "me too."
 ```
 
 #### Step 8: examining your csv file "demo_header_prepend_log_message_to_csv.csv"
 ```tcl
 "date","log level","data"
-"[02/26/2015 22:55:02 PST]","[info     ]","'me too.'"
-"[02/26/2015 22:54:57 PST]","[info     ]","'Hi Tony, good to see you.'"
-"[02/26/2015 22:54:53 PST]","[info     ]","'Hi Tom,'"
+"[02/26/2015 23:05:44 PST]","[info     ]","'me too.'"
+"[02/26/2015 23:05:42 PST]","[info     ]","'Hi Tony, good to see you.'"
+"[02/26/2015 23:05:41 PST]","[info     ]","'Hi Tom,'"
 ```
 
 

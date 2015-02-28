@@ -53,7 +53,7 @@ configureLogger ${logfile} \
     -date {%a %b %m/%d/%Y %T %Z}\
     -format {[%date%] [%caller%] [%priority%] '%message%'}
 
-${log2File}::info 'Good morning America'
+${log2File}::info "Good morning America"
 ```
 
 ### Step 5: checking your log message from file before applying to your code

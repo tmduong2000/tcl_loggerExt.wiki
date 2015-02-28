@@ -67,7 +67,7 @@ configureLogger ${log2CSV} \
     -filetype {csv}\
     -format {[%date%] _csv_ [%caller%] _csv_ [%priority%] _csv_ '%message%'}
 
-${log2CSV}::info 'Good morning America'
+${log2CSV}::info "Good morning America"
 ```
 
 ### Step 5: checking your log message from file before applying to your code

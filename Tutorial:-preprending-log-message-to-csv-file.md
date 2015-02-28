@@ -14,7 +14,7 @@
 In this example, I will use "demo_prepend_log_message_to_csv.csv" as sample file.  The log message format will be **[date] [log priority] 'message'** where date must configure with this format **mm/dd/yyyy HH:MM:SS timezone**.
 <br>
 
-#### Step 1: create log service
+#### Step 1: creating log service
 ```tcl
 package require Tcl
 package require logger
@@ -25,7 +25,7 @@ namespace import ::loggerExt::*
 set log2CSV [::logger::init logToCSV]
 ```
 
-#### Step 2: configure configOptions
+#### Step 2: configuring configOptions
 ```tcl
 setConfigOption filename "demo_prepend_log_message_to_csv.csv"
 
@@ -42,14 +42,14 @@ configureLogger ${log2CSV} \
     -filetype {csv}\
     -format {[%date%] _csv_ [%priority%] _csv_ '%message%'}
 
-${log2CSV}::info 'Hi Tom,'
+${log2CSV}::info "Hi Tom,"
 after 2000
-${log2CSV}::info 'Hi Tony, good to see you.'
+${log2CSV}::info "Hi Tony, good to see you."
 after 3000
-${log2CSV}::info 'me too.'
+${log2CSV}::info "me too."
 ```
 
-#### Step 4: check your csv file "demo_prepend_log_message_to_csv.csv"
+#### Step 4: examining your csv file "demo_prepend_log_message_to_csv.csv"
 ```tcl
 "[02/26/2015 21:59:28 PST]","[info     ]","'me too.'"
 "[02/26/2015 21:59:25 PST]","[info     ]","'Hi Tony, good to see you.'"

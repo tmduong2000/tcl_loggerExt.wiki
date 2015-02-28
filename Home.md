@@ -1,4 +1,4 @@
-### Welcome to the tcl_loggerExt wiki!
+### Tcl: Welcome to the loggerExt wiki!
 
 ***
 
